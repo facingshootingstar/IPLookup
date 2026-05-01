@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>IPLookup — IP Address Info</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">🌐 IP<span class="accent">Lookup</span></h1>
+    <div class="search-bar">
+        <input type="text" id="ip-input" class="input" placeholder="Enter IP address (or leave empty for your IP)">
+        <button class="btn btn-primary" onclick="lookup()">🔍 Lookup</button>
+    </div>
+    <div class="result" id="result"></div>
+    <div class="your-info">
+        <h3>📊 Your Connection Info</h3>
+        <div class="info-grid" id="your-info"></div>
+    </div>
+</div>
+<script src="app.js"></script>
+</body></html>
